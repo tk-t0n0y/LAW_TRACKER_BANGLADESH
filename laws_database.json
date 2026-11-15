@@ -40,7 +40,8 @@
     "title": "1829",
     "url": "http://bdlaws.minlaw.gov.bd/act-1320.html",
     "first_tracked": "2026-07-01",
-    "hash": "72a9592b515bd562824633f278e3bfdc"
+    "hash": "122720ac3a27a79c5685e895131ec14b",
+    "last_changed": "2026-11-15"
   },
   "1321": {
     "id": "1321",
@@ -402,7 +403,8 @@
     "title": "1881",
     "url": "http://bdlaws.minlaw.gov.bd/act-46.html",
     "first_tracked": "2026-07-01",
-    "hash": "2a37bb06d7975f03209f721375f29421"
+    "hash": "524aa2d7e74e2c9f21df71d109ff2bb0",
+    "last_changed": "2026-11-15"
   },
   "47": {
     "id": "47",
@@ -468,7 +470,8 @@
     "title": "1885",
     "url": "http://bdlaws.minlaw.gov.bd/act-55.html",
     "first_tracked": "2026-07-01",
-    "hash": "22887fad94df379794d53f4a344b90d7"
+    "hash": "ed12049e566b82f44ae5aeef32a80f9a",
+    "last_changed": "2026-11-15"
   },
   "56": {
     "id": "56",
@@ -806,8 +809,8 @@
     "title": "1913",
     "url": "http://bdlaws.minlaw.gov.bd/act-100.html",
     "first_tracked": "2026-07-01",
-    "hash": "1dc1a88043823a5f8c1239e1a4977ce8",
-    "last_changed": "2026-09-13"
+    "hash": "11ea4a628f5861db1e517b27117b5153",
+    "last_changed": "2026-11-15"
   },
   "101": {
     "id": "101",
@@ -997,8 +1000,8 @@
     "title": "1923",
     "url": "http://bdlaws.minlaw.gov.bd/act-126.html",
     "first_tracked": "2026-07-01",
-    "hash": "7bc2207ff6000107ca2eee18e581c000",
-    "last_changed": "2026-08-30"
+    "hash": "1bd6900c9bf133e05a9b8d94a148d3bf",
+    "last_changed": "2026-11-15"
   },
   "127": {
     "id": "127",
@@ -1152,8 +1155,8 @@
     "title": "1928",
     "url": "http://bdlaws.minlaw.gov.bd/act-147.html",
     "first_tracked": "2026-07-01",
-    "hash": "a851e500a764b98a1e2842011456ea9a",
-    "last_changed": "2026-10-04"
+    "hash": "af9df885ceb14e5e72f0d0258b072c71",
+    "last_changed": "2026-11-15"
   },
   "148": {
     "id": "148",
@@ -1835,7 +1838,8 @@
     "title": "1948",
     "url": "http://bdlaws.minlaw.gov.bd/act-226.html",
     "first_tracked": "2026-07-01",
-    "hash": "bef3cc536ac8620bdfe2834129cb0788"
+    "hash": "a547d9234366cefd0533713a223f6a05",
+    "last_changed": "2026-11-15"
   },
   "227": {
     "id": "227",
@@ -2115,8 +2119,8 @@
     "title": "1953",
     "url": "http://bdlaws.minlaw.gov.bd/act-258.html",
     "first_tracked": "2026-07-01",
-    "hash": "8ddd270465fa9bba8692cc2196f14bbc",
-    "last_changed": "2026-08-30"
+    "hash": "037a47dfe0deccd37474cfd0c41deddb",
+    "last_changed": "2026-11-15"
   },
   "259": {
     "id": "259",
@@ -2130,7 +2134,8 @@
     "title": "1953",
     "url": "http://bdlaws.minlaw.gov.bd/act-260.html",
     "first_tracked": "2026-07-01",
-    "hash": "937929c88e6ec42e9c28188fa49ece39"
+    "hash": "123e7b4d96e6eac863d1c644ebecb908",
+    "last_changed": "2026-11-15"
   },
   "1357": {
     "id": "1357",
@@ -2181,8 +2186,8 @@
     "title": "1956",
     "url": "http://bdlaws.minlaw.gov.bd/act-263.html",
     "first_tracked": "2026-07-01",
-    "hash": "701b7e682d6412e7c2089d7316965867",
-    "last_changed": "2026-08-16"
+    "hash": "fb2d9033384495493d099074262a333b",
+    "last_changed": "2026-11-15"
   },
   "264": {
     "id": "264",
@@ -2627,7 +2632,8 @@
     "title": "1961",
     "url": "http://bdlaws.minlaw.gov.bd/act-317.html",
     "first_tracked": "2026-07-01",
-    "hash": "8441f6ab023f670f76a784d60bf84dd8"
+    "hash": "7f5e393b30a44e0a6b2c0504a21d9ff5",
+    "last_changed": "2026-11-15"
   },
   "318": {
     "id": "318",
@@ -2781,7 +2787,8 @@
     "title": "1964",
     "url": "http://bdlaws.minlaw.gov.bd/act-338.html",
     "first_tracked": "2026-07-01",
-    "hash": "b859fdca72b20a100c74351fa7c1ea3d"
+    "hash": "20b4cedddb822983513f68f5aacf0e91",
+    "last_changed": "2026-11-15"
   },
   "339": {
     "id": "339",
@@ -3644,7 +3651,8 @@
     "title": "1973",
     "url": "http://bdlaws.minlaw.gov.bd/act-451.html",
     "first_tracked": "2026-07-01",
-    "hash": "c955ce571c0f414f6ee066ad1104e9e4"
+    "hash": "d80f0e7ef80c9f2d9b5cf0d4c6f20a50",
+    "last_changed": "2026-11-15"
   },
   "452": {
     "id": "452",
@@ -3898,8 +3906,8 @@
     "title": "1975",
     "url": "http://bdlaws.minlaw.gov.bd/act-485.html",
     "first_tracked": "2026-07-01",
-    "hash": "3889c5fe1cd774d661f452bbb742ea07",
-    "last_changed": "2026-09-27"
+    "hash": "f809d1259f32f32d6cd2810ead5a5a6a",
+    "last_changed": "2026-11-15"
   },
   "486": {
     "id": "486",
@@ -4041,7 +4049,8 @@
     "title": "1975",
     "url": "http://bdlaws.minlaw.gov.bd/act-504.html",
     "first_tracked": "2026-07-01",
-    "hash": "b23f9ef4821ce6acd24f91c13e93ec2e"
+    "hash": "f0bae6bf70356cdbb27b34704f1d1674",
+    "last_changed": "2026-11-15"
   },
   "505": {
     "id": "505",
@@ -4355,7 +4364,8 @@
     "title": "1977",
     "url": "http://bdlaws.minlaw.gov.bd/act-548.html",
     "first_tracked": "2026-07-01",
-    "hash": "9b5014d3c937a1a4dc1d0a2925ff1e2f"
+    "hash": "2fafcec0e8f2c89bc669937861853327",
+    "last_changed": "2026-11-15"
   },
   "549": {
     "id": "549",
@@ -4734,7 +4744,8 @@
     "title": "1980",
     "url": "http://bdlaws.minlaw.gov.bd/act-600.html",
     "first_tracked": "2026-07-01",
-    "hash": "01909d81c6c48731095d25e4988dde40"
+    "hash": "e6e297aa0e0c0f4db13621c1a20e8f3a",
+    "last_changed": "2026-11-15"
   },
   "601": {
     "id": "601",
@@ -5234,7 +5245,8 @@
     "title": "1984",
     "url": "http://bdlaws.minlaw.gov.bd/act-668.html",
     "first_tracked": "2026-07-01",
-    "hash": "c116dc9d3268b65034463b5ee13a80c3"
+    "hash": "7d7acabaa0560d3e54a93abf65a47b79",
+    "last_changed": "2026-11-15"
   },
   "669": {
     "id": "669",
@@ -5263,8 +5275,8 @@
     "title": "1984",
     "url": "http://bdlaws.minlaw.gov.bd/act-672.html",
     "first_tracked": "2026-07-01",
-    "hash": "3eeecc39af18385b778d8d9870b41acf",
-    "last_changed": "2026-10-04"
+    "hash": "db1756c8060e4022446077879bbd28c2",
+    "last_changed": "2026-11-15"
   },
   "673": {
     "id": "673",
@@ -5546,7 +5558,8 @@
     "title": "১৯৮৭",
     "url": "http://bdlaws.minlaw.gov.bd/act-710.html",
     "first_tracked": "2026-07-01",
-    "hash": "18ade3f739443c11066043b3cde8c0c3"
+    "hash": "41345c9c32eda0f3974cba7cd99722bc",
+    "last_changed": "2026-11-15"
   },
   "711": {
     "id": "711",
@@ -5614,7 +5627,8 @@
     "title": "১৯৮৯",
     "url": "http://bdlaws.minlaw.gov.bd/act-719.html",
     "first_tracked": "2026-07-01",
-    "hash": "39ee7de5ad643fe736145f34087a49a4"
+    "hash": "dee6a1cf1eb3657288b359dbb84a0753",
+    "last_changed": "2026-11-15"
   },
   "720": {
     "id": "720",
@@ -5736,7 +5750,8 @@
     "title": "১৯৯০",
     "url": "http://bdlaws.minlaw.gov.bd/act-736.html",
     "first_tracked": "2026-07-01",
-    "hash": "cc1fdc28de9ba73ffb0d4aefc35edcc0"
+    "hash": "b963c1c98d1677b9cc18c774f70c53d1",
+    "last_changed": "2026-11-15"
   },
   "737": {
     "id": "737",
@@ -5758,8 +5773,8 @@
     "title": "১৯৯০",
     "url": "http://bdlaws.minlaw.gov.bd/act-739.html",
     "first_tracked": "2026-07-01",
-    "hash": "5be1e8bf5010df31035d76649fa0a7e2",
-    "last_changed": "2026-09-13"
+    "hash": "d822ca9f057088d7c1cc63732ab3cf97",
+    "last_changed": "2026-11-15"
   },
   "740": {
     "id": "740",
@@ -5802,8 +5817,8 @@
     "title": "১৯৯০",
     "url": "http://bdlaws.minlaw.gov.bd/act-745.html",
     "first_tracked": "2026-07-01",
-    "hash": "d9156c6d933050d0fec873a741472e51",
-    "last_changed": "2026-10-18"
+    "hash": "80e6601d25f73e8430d6f2fbbac8137a",
+    "last_changed": "2026-11-15"
   },
   "746": {
     "id": "746",
@@ -6079,7 +6094,8 @@
     "title": "১৯৯৪",
     "url": "http://bdlaws.minlaw.gov.bd/act-782.html",
     "first_tracked": "2026-07-01",
-    "hash": "b990e278344c58536cf9494f269ad011"
+    "hash": "3a75aaf59a3a43f7ada1eb613844d8e0",
+    "last_changed": "2026-11-15"
   },
   "783": {
     "id": "783",
@@ -6327,7 +6343,8 @@
     "title": "১৯৯৭",
     "url": "http://bdlaws.minlaw.gov.bd/act-816.html",
     "first_tracked": "2026-07-01",
-    "hash": "175cfa5d8f1d6b9d95658a24e91ae5c4"
+    "hash": "11f326c077325f569a88b9fcdf4685a6",
+    "last_changed": "2026-11-15"
   },
   "817": {
     "id": "817",
@@ -6517,7 +6534,8 @@
     "title": "২০০০",
     "url": "http://bdlaws.minlaw.gov.bd/act-842.html",
     "first_tracked": "2026-07-01",
-    "hash": "f23249e549d53848584009a449874085"
+    "hash": "3e0abd9a6b2b817063aa035b867835db",
+    "last_changed": "2026-11-15"
   },
   "843": {
     "id": "843",
@@ -6754,14 +6772,16 @@
     "title": "২০০১",
     "url": "http://bdlaws.minlaw.gov.bd/act-874.html",
     "first_tracked": "2026-07-01",
-    "hash": "3b8eb1f06e26d1ddf3709879b6b2bb64"
+    "hash": "c01ac60e510eef559ede295d9e1dfe1d",
+    "last_changed": "2026-11-15"
   },
   "875": {
     "id": "875",
     "title": "২০০১",
     "url": "http://bdlaws.minlaw.gov.bd/act-875.html",
     "first_tracked": "2026-07-01",
-    "hash": "907bc970d5162b21c55d7c3355a296dc"
+    "hash": "f61290c08a116d1f55f02186f6532438",
+    "last_changed": "2026-11-15"
   },
   "876": {
     "id": "876",
@@ -7434,8 +7454,8 @@
     "title": "২০০৯",
     "url": "http://bdlaws.minlaw.gov.bd/act-1010.html",
     "first_tracked": "2026-07-01",
-    "hash": "974585358d204e6eb8b57875931ac4be",
-    "last_changed": "2026-08-30"
+    "hash": "23a56db60c673056d187f018be4be4d6",
+    "last_changed": "2026-11-15"
   },
   "1011": {
     "id": "1011",
@@ -7525,8 +7545,8 @@
     "title": "২০০৯",
     "url": "http://bdlaws.minlaw.gov.bd/act-1021.html",
     "first_tracked": "2026-07-01",
-    "hash": "a42daee8a67bcb608cd3530a1ce410e1",
-    "last_changed": "2026-08-09"
+    "hash": "6e6c41d8e41812a72386fd0e31b454ae",
+    "last_changed": "2026-11-15"
   },
   "1022": {
     "id": "1022",
@@ -7623,7 +7643,8 @@
     "title": "২০১০",
     "url": "http://bdlaws.minlaw.gov.bd/act-1034.html",
     "first_tracked": "2026-07-01",
-    "hash": "1e900cca9adbe7752e1e5e5e87a68175"
+    "hash": "9c551eb60bc0846bd4367d87eb8e221c",
+    "last_changed": "2026-11-15"
   },
   "1035": {
     "id": "1035",
@@ -8100,7 +8121,8 @@
     "title": "২০১৩",
     "url": "http://bdlaws.minlaw.gov.bd/act-1111.html",
     "first_tracked": "2026-07-01",
-    "hash": "057021beb74af08ee62e8463ac604457"
+    "hash": "c2805c9e39f48034a72b43ab70644158",
+    "last_changed": "2026-11-15"
   },
   "1112": {
     "id": "1112",
@@ -8232,7 +8254,8 @@
     "title": "২০১৩",
     "url": "http://bdlaws.minlaw.gov.bd/act-1129.html",
     "first_tracked": "2026-07-01",
-    "hash": "357c43cfb7c6d2150943f76b4e1780c1"
+    "hash": "5feab87226f970188fce651e182fdb7a",
+    "last_changed": "2026-11-15"
   },
   "1130": {
     "id": "1130",
@@ -8269,8 +8292,8 @@
     "title": "২০১৩",
     "url": "http://bdlaws.minlaw.gov.bd/act-1134.html",
     "first_tracked": "2026-07-01",
-    "hash": "bb834e1c785700ab72c8993805af1265",
-    "last_changed": "2026-09-27"
+    "hash": "98f5f0428a35b09fe36ac638fe7154bb",
+    "last_changed": "2026-11-15"
   },
   "1135": {
     "id": "1135",
@@ -9481,8 +9504,8 @@
     "title": "২০২০",
     "url": "http://bdlaws.minlaw.gov.bd/act-1298.html",
     "first_tracked": "2026-07-01",
-    "hash": "7cbf4e64e4dba100c5ebf870026621d9",
-    "last_changed": "2026-09-13"
+    "hash": "fc78b580e2c7a6d2c1b42e8f2b741bc4",
+    "last_changed": "2026-11-15"
   },
   "1299": {
     "id": "1299",
@@ -9531,8 +9554,8 @@
     "title": "২০২০",
     "url": "http://bdlaws.minlaw.gov.bd/act-1304.html",
     "first_tracked": "2026-07-01",
-    "hash": "e433736547c427121e813650a43334db",
-    "last_changed": "2026-08-23"
+    "hash": "e591cd2dda6d04089f620698067868ee",
+    "last_changed": "2026-11-15"
   },
   "1305": {
     "id": "1305",
@@ -9687,7 +9710,8 @@
     "title": "২০২১",
     "url": "http://bdlaws.minlaw.gov.bd/act-1369.html",
     "first_tracked": "2026-07-01",
-    "hash": "016606e04f6f2e481fbe2da6f3c54c9c"
+    "hash": "9ac6080e36cc4e0f1cdfc7919dbcbce5",
+    "last_changed": "2026-11-15"
   },
   "1370": {
     "id": "1370",
@@ -10007,7 +10031,8 @@
     "title": "২০২২",
     "url": "http://bdlaws.minlaw.gov.bd/act-1413.html",
     "first_tracked": "2026-07-01",
-    "hash": "d6dafbcc42413cece047fe945531ac3c"
+    "hash": "83ae109b77af97f58c400ec8af87e414",
+    "last_changed": "2026-11-15"
   },
   "1414": {
     "id": "1414",
@@ -10779,7 +10804,8 @@
     "title": "২০২৫",
     "url": "http://bdlaws.minlaw.gov.bd/act-1520.html",
     "first_tracked": "2026-07-01",
-    "hash": "e569715a7ba5bf5aa13a1ffb0d4470a5"
+    "hash": "42f888b5915358bfacb864173276005b",
+    "last_changed": "2026-11-15"
   },
   "1521": {
     "id": "1521",
@@ -11019,8 +11045,8 @@
     "title": "২০২৫",
     "url": "http://bdlaws.minlaw.gov.bd/act-1553.html",
     "first_tracked": "2026-07-01",
-    "hash": "520db5ce9d145efa13acd42f5dd40e6b",
-    "last_changed": "2026-08-30"
+    "hash": "0b346fcbca199312fb0db415b6c2de3e",
+    "last_changed": "2026-11-15"
   },
   "1554": {
     "id": "1554",
@@ -11063,7 +11089,8 @@
     "title": "২০২৫",
     "url": "http://bdlaws.minlaw.gov.bd/act-1559.html",
     "first_tracked": "2026-07-01",
-    "hash": "e9cdb8f2e2a13a9b91f1fcbf0690e688"
+    "hash": "24326f3e8a6c77918c1b5bdeefce098f",
+    "last_changed": "2026-11-15"
   },
   "1560": {
     "id": "1560",
@@ -11170,7 +11197,8 @@
     "title": "২০২৫",
     "url": "http://bdlaws.minlaw.gov.bd/act-1574.html",
     "first_tracked": "2026-07-01",
-    "hash": "0d16f2c8eefa2eb68495461ce4192652"
+    "hash": "aed6a81237cbde71121877c609fb91b8",
+    "last_changed": "2026-11-15"
   },
   "1575": {
     "id": "1575",
@@ -11456,7 +11484,8 @@
     "title": "২০২৬",
     "url": "http://bdlaws.minlaw.gov.bd/act-1612.html",
     "first_tracked": "2026-07-01",
-    "hash": "d8156222fe64059bcdabff3231eb9e87"
+    "hash": "de7b532f5e4d8049ff712cec064be1c6",
+    "last_changed": "2026-11-15"
   },
   "1613": {
     "id": "1613",
@@ -11699,7 +11728,8 @@
     "title": "২০২৬",
     "url": "http://bdlaws.minlaw.gov.bd/act-1645.html",
     "first_tracked": "2026-07-01",
-    "hash": "35aa65512b03bfec3e684219a11e1d2b"
+    "hash": "70de72495a17ddb954e7c5567f466fff",
+    "last_changed": "2026-11-15"
   },
   "1646": {
     "id": "1646",
@@ -11869,8 +11899,8 @@
     "title": "২০২৬",
     "url": "http://bdlaws.minlaw.gov.bd/act-1668.html",
     "first_tracked": "2026-07-01",
-    "hash": "add1d04183fee3521fed04759d154228",
-    "last_changed": "2026-09-20"
+    "hash": "1cb15989394572affc125091a3142c8d",
+    "last_changed": "2026-11-15"
   },
   "1669": {
     "id": "1669",
@@ -12040,7 +12070,8 @@
     "title": "২০২৬",
     "url": "http://bdlaws.minlaw.gov.bd/act-1692.html",
     "first_tracked": "2026-07-01",
-    "hash": "8a0198d8801f6e8010bc7235fdb41bf0"
+    "hash": "43e591b6f25c99d1b68321bf72c080ac",
+    "last_changed": "2026-11-15"
   },
   "1693": {
     "id": "1693",
@@ -12208,7 +12239,8 @@
     "title": "২০২৬",
     "url": "http://bdlaws.minlaw.gov.bd/act-1719.html",
     "first_tracked": "2026-07-01",
-    "hash": "8c9fad759a90a4d558723cc19345d904"
+    "hash": "23728abbbad4918f3dcf03819d45aa62",
+    "last_changed": "2026-11-15"
   },
   "1722": {
     "id": "1722",
