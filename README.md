@@ -3,26 +3,31 @@
 <!-- LATEST_LAWS_START -->
 > [!IMPORTANT]
 > **🇧🇩 Laws of Bangladesh Tracker Status**
-> * **Last Checked:** `2026-12-06 05:04:40 UTC`
-> * **Status:** 🔔 **New updates tracked!** (Audited 63 laws on this run)
+> * **Last Checked:** `2026-12-13 11:00:26 UTC`
+> * **Status:** 🔔 **New updates tracked!** (Audited 67 laws on this run)
 > 
 > ### 🆕 Newly Enacted Laws:
-> * **[২০২৬](http://bdlaws.minlaw.gov.bd/act-1746.html)** (ID: 1746)
-> * **[২০২৬](http://bdlaws.minlaw.gov.bd/act-1745.html)** (ID: 1745)
+> * **[2026](http://bdlaws.minlaw.gov.bd/act-1760.html)** (ID: 1760)
+> * **[2026](http://bdlaws.minlaw.gov.bd/act-1759.html)** (ID: 1759)
+> * **[2026](http://bdlaws.minlaw.gov.bd/act-1758.html)** (ID: 1758)
+> * **[2026](http://bdlaws.minlaw.gov.bd/act-1755.html)** (ID: 1755)
+> * **[2026](http://bdlaws.minlaw.gov.bd/act-1750.html)** (ID: 1750)
+> * **[2026](http://bdlaws.minlaw.gov.bd/act-1749.html)** (ID: 1749)
 > 
 > ### ⚠️ Modified / Amended Provisions:
-> * **[২০২৬](http://bdlaws.minlaw.gov.bd/act-1717.html)** (ID: 1717) — *Word change detected*
-> * **[২০২৬](http://bdlaws.minlaw.gov.bd/act-1698.html)** (ID: 1698) — *Word change detected*
-> * **[২০২৬](http://bdlaws.minlaw.gov.bd/act-1687.html)** (ID: 1687) — *Word change detected*
-> * **[২০২৬](http://bdlaws.minlaw.gov.bd/act-1666.html)** (ID: 1666) — *Word change detected*
-> * **[২০২৬](http://bdlaws.minlaw.gov.bd/act-1642.html)** (ID: 1642) — *Word change detected*
-> * **[২০২৬](http://bdlaws.minlaw.gov.bd/act-1624.html)** (ID: 1624) — *Word change detected*
-> * **[২০২৬](http://bdlaws.minlaw.gov.bd/act-1619.html)** (ID: 1619) — *Word change detected*
-> * **[২০২৬](http://bdlaws.minlaw.gov.bd/act-1594.html)** (ID: 1594) — *Word change detected*
-> * **[২০২৫](http://bdlaws.minlaw.gov.bd/act-1587.html)** (ID: 1587) — *Word change detected*
-> * **[২০২৩](http://bdlaws.minlaw.gov.bd/act-1483.html)** (ID: 1483) — *Word change detected*
-> * ... and **50** other law changes.
+> * **[২০২৬](http://bdlaws.minlaw.gov.bd/act-1723.html)** (ID: 1723) — *Word change detected*
+> * **[২০২৬](http://bdlaws.minlaw.gov.bd/act-1670.html)** (ID: 1670) — *Word change detected*
+> * **[২০২৬](http://bdlaws.minlaw.gov.bd/act-1654.html)** (ID: 1654) — *Word change detected*
+> * **[২০২৬](http://bdlaws.minlaw.gov.bd/act-1625.html)** (ID: 1625) — *Word change detected*
+> * **[২০২৬](http://bdlaws.minlaw.gov.bd/act-1618.html)** (ID: 1618) — *Word change detected*
+> * **[২০২৪](http://bdlaws.minlaw.gov.bd/act-1511.html)** (ID: 1511) — *Word change detected*
+> * **[২০২৪](http://bdlaws.minlaw.gov.bd/act-1507.html)** (ID: 1507) — *Word change detected*
+> * **[২০২৩](http://bdlaws.minlaw.gov.bd/act-1430.html)** (ID: 1430) — *Word change detected*
+> * **[২০২২](http://bdlaws.minlaw.gov.bd/act-1416.html)** (ID: 1416) — *Word change detected*
+> * **[২০২০](http://bdlaws.minlaw.gov.bd/act-1353.html)** (ID: 1353) — *Word change detected*
+> * ... and **39** other law changes.
 <!-- LATEST_LAWS_END -->
+
 
 
 
